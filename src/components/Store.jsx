@@ -2,9 +2,9 @@ import React from 'react'
 import { motion } from 'framer-motion'
 
 const products = [
-  {id:1,title:'Limited Edition Steelbook',price:'$49.99',img:'/images/sololeveling6813.jpg'},
-  {id:2,title:'Soundtrack (Digital)',price:'$9.99',img:'/images/sololeveling6814.jpg'},
-  {id:3,title:'NEXUS-9 Skin',price:'$14.99',img:'/images/sololeveling6816.jpg'}
+  {id:1,title:'Limited Edition Steelbook',price:'$49.99',img:'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80'},
+  {id:2,title:'Soundtrack (Digital)',price:'$9.99',img:'https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&q=80'},
+  {id:3,title:'NEXUS-9 Skin',price:'$14.99',img:'https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=800&q=80'}
 ]
 
 export default function Store(){
